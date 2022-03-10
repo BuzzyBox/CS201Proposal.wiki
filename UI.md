@@ -51,4 +51,20 @@ So the game's UI will be very important when it comes to not just the gameplay b
 
   There might be a scene where the gnome has a flashback at these checkpoints, but again looking at the time I do have for creating this game I might have to reduce it down to just dialogue boxes or remove this area completely 
 
-* While the health bar is still a concept of the game that I might not implement yet if the gnome falls down a very long way it will reduce his health and if the player is not careful they will be greeted with a game over screen. and it is up to them if they wish to continue from their last check point or return to the main menu
+* While the health bar is still a concept of the game that I might not implement yet if the gnome falls down a very long way it will reduce his health and if the player is not careful they will be greeted with a game over screen. and it is up to them if they wish to continue from their last check point or return to the main menu 
+
+***
+
+# The Game's Style 
+While I don't think I will have time to create any of the assets or most of the art,  I do have a particular style in mind for the game and its appeal to the audience.  
+
+
+
+<img src = "https://user-images.githubusercontent.com/85328835/157774214-b03f3ef0-42d7-493d-9fe4-694cef19ea21.jpg" width = "400"/>
+<img src = "https://user-images.githubusercontent.com/85328835/157774217-ac17bf4c-92af-462f-810f-e964d4013f49.png" width = "225"/>
+<img src = "https://user-images.githubusercontent.com/85328835/157774219-6ca6f0e0-073d-4e12-ad2f-7ac9dcbbe234.jpg" width = "400"/> 
+
+
+* The style I am thinking of would be a combination or one of the examples of the games above. "A Short Hike", "Night in the Woods" and "Baba is You" all have a very simplistic but geometrical art style, they have a wide range of vibrant, mood-setting colour palettes to set the themes of their games, and the backgrounds are atmospheric but don't overshadow the main characters. This is what I will be thinking about when setting the style and tone for my game, but of course, it has to be a very simple style. As there is little time on my hands to make everything detailed I will be looking at assets that implement basic shapes into the characters and setting. 
+
+
