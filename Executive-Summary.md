@@ -18,7 +18,7 @@ The player will also have to sell items in order to not overload the backpack, i
 This will also fit into its theme of carrying a heavy burden and letting things go.
 
 ## Inspiration
-<img src="https://img-eshop.cdn.nintendo.net/i/bc0bb51b14fcde8f0efadfc806c627c08f22dcb804c05d154b522841db586e5f.jpg" width = "400"/>
+<img src="https://img-eshop.cdn.nintendo.net/i/bc0bb51b14fcde8f0efadfc806c627c08f22dcb804c05d154b522841db586e5f.jpg" width = "500"/>
 <img src="https://user-images.githubusercontent.com/85328835/157681193-241fc86b-e7cc-4f52-a549-a0d56a6be26c.png" width = "280"/>
 <img src="https://user-images.githubusercontent.com/85328835/157681523-1ee051b4-2924-42a7-91c3-577103bdab96.png" width = "370"/>
 
