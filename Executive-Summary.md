@@ -20,9 +20,9 @@ This will also fit into its theme of carrying a heavy burden and letting things 
 ## Inspiration
 <img src="https://img-eshop.cdn.nintendo.net/i/bc0bb51b14fcde8f0efadfc806c627c08f22dcb804c05d154b522841db586e5f.jpg" width = "500"/>
 <img src="https://user-images.githubusercontent.com/85328835/157681193-241fc86b-e7cc-4f52-a549-a0d56a6be26c.png" width = "280"/>
-<img src="https://user-images.githubusercontent.com/85328835/157681523-1ee051b4-2924-42a7-91c3-577103bdab96.png" width = "373"/>
+<img src="https://user-images.githubusercontent.com/85328835/157681523-1ee051b4-2924-42a7-91c3-577103bdab96.png" width = "370"/>
 
-The idea for my game was inspired by other indie titles such as "A Short Hike", "Getting Over It" and "Celeste". I liked how their unique game styles are intertwined with their narratives. For example, their games show a deeper meaning  while the player/protagonist is climbing up the mountain, representing big changes or struggles player's/protagonist's life and how they feel about the entire process; And whether or not to give up halfway through their journey. 
+The idea for my game was inspired by other indie titles such as "A Short Hike", "Getting Over It" and "Celeste". I liked how their unique game styles are intertwined with their narratives. For example, their games show a deeper meaning while the player/protagonist is climbing up the mountain, representing big changes or struggles player's/protagonist's life and how they feel about the entire process; And whether or not to give up halfway through their journey. 
 
 ## Selling Points
 
