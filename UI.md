@@ -1,11 +1,11 @@
 # The Game's UI
 So the game's UI will be very important when it comes to not just the gameplay but also the inventory items and menus. Since the player will have to be cautious of what items they need to keep, it's important for them to be able to understand the item menu and able to read the stats of the selected item.
 ## Title Menu and Settings 
-<img src="https://user-images.githubusercontent.com/85328835/157770848-734c984d-3e7b-43bc-add9-fd631a5700e4.png" width = "180"/>
-<img src="https://user-images.githubusercontent.com/85328835/157770939-48cca453-931d-4607-a4f6-78f603aee60c.png" width = "180"/>
-<img src ="https://user-images.githubusercontent.com/85328835/157771032-1b47c24e-b392-4562-9585-02b784d7da75.png" width = "180"/> 
-<img src ="https://user-images.githubusercontent.com/85328835/157771171-b6e860e2-d612-44fe-921e-d78c7edef313.png" width = "180"/>
-<img src ="https://user-images.githubusercontent.com/85328835/157771271-40600b44-146c-4713-b067-b2716d24f8b3.png" width = "180"/> 
+<img src="https://user-images.githubusercontent.com/85328835/157770848-734c984d-3e7b-43bc-add9-fd631a5700e4.png" width = "200"/>
+<img src="https://user-images.githubusercontent.com/85328835/157770939-48cca453-931d-4607-a4f6-78f603aee60c.png" width = "200"/>
+<img src ="https://user-images.githubusercontent.com/85328835/157771032-1b47c24e-b392-4562-9585-02b784d7da75.png" width = "200"/> 
+<img src ="https://user-images.githubusercontent.com/85328835/157771171-b6e860e2-d612-44fe-921e-d78c7edef313.png" width = "200"/>
+<img src ="https://user-images.githubusercontent.com/85328835/157771271-40600b44-146c-4713-b067-b2716d24f8b3.png" width = "200"/> 
  
 * These UI wireframes represent what the player will first see when they boot up the game. The player has the option to go through setting from changing the volume, resolution, learning how to play and reading the credits.
 
@@ -16,10 +16,10 @@ So the game's UI will be very important when it comes to not just the gameplay b
 
 
 ## Game Scene and Inventory Menu
-<img src = "https://user-images.githubusercontent.com/85328835/157771858-607e356c-4219-485e-9ff8-040e1ff12429.png" width = "250"/>
-<img src = "https://user-images.githubusercontent.com/85328835/157771869-0dc60cb0-0058-438f-987a-55a691cd7807.png" width = "250"/>
-<img src = "https://user-images.githubusercontent.com/85328835/157771876-c3ff9bbd-4284-4cc0-9271-0f722b06d731.png" width = "250"/>
-<img src = "https://user-images.githubusercontent.com/85328835/157771877-fca6c7b0-ed8d-4fd4-ae49-70d12c7e99bc.png" width = "250"/> 
+<img src = "https://user-images.githubusercontent.com/85328835/157771858-607e356c-4219-485e-9ff8-040e1ff12429.png" width = "280"/>
+<img src = "https://user-images.githubusercontent.com/85328835/157771869-0dc60cb0-0058-438f-987a-55a691cd7807.png" width = "280"/>
+<img src = "https://user-images.githubusercontent.com/85328835/157771876-c3ff9bbd-4284-4cc0-9271-0f722b06d731.png" width = "280"/>
+<img src = "https://user-images.githubusercontent.com/85328835/157771877-fca6c7b0-ed8d-4fd4-ae49-70d12c7e99bc.png" width = "280"/> 
 
 * When the game begins the player will be placed at the beginning of the mountain along with the  gnome, having the option to collect the first coin and jump up on different platforms
 
@@ -31,9 +31,9 @@ So the game's UI will be very important when it comes to not just the gameplay b
 * And finally, the Information menu will keep players on a better track of their current items, where they can read the description and the current stats of the item and how useful it will be while climbing up each stage of the mountain.
 
 ## Character Interaction and Shopping Menu 
-<img src = "https://user-images.githubusercontent.com/85328835/157772650-96bdb41a-49a0-4e46-b119-584c50075b88.png" width = "320"/>
-<img src = "https://user-images.githubusercontent.com/85328835/157772669-7eb1f158-fe57-4ff1-b664-72dadedf3d83.png" width = "320"/>
-<img src = "https://user-images.githubusercontent.com/85328835/157772675-f138edc1-4500-43b8-b5ac-e924a3d16520.png" width = "320"/> 
+<img src = "https://user-images.githubusercontent.com/85328835/157772650-96bdb41a-49a0-4e46-b119-584c50075b88.png" width = "350"/>
+<img src = "https://user-images.githubusercontent.com/85328835/157772669-7eb1f158-fe57-4ff1-b664-72dadedf3d83.png" width = "350"/>
+<img src = "https://user-images.githubusercontent.com/85328835/157772675-f138edc1-4500-43b8-b5ac-e924a3d16520.png" width = "350"/> 
 
 * There will be an indicator for the player when they interact with a character or object, and when they press one of either key a text box will appear above the character's head or a dialogue box showing information about the object.
 
@@ -42,10 +42,10 @@ So the game's UI will be very important when it comes to not just the gameplay b
 
 ## Check Points and Game Overs 
 
-<img src = "https://user-images.githubusercontent.com/85328835/157773075-6f9aec74-81ec-4838-87ef-62e4cc6f4d7a.png" width = "250"/>
-<img src = "https://user-images.githubusercontent.com/85328835/157773084-5e550907-8f26-47c3-82ef-fa2a92367bdf.png" width = "250"/>
-<img src = "https://user-images.githubusercontent.com/85328835/157773094-bfa9fe3e-11a9-426f-ad7f-c18fd5a92eb6.png" width = "250"/>
-<img src = "https://user-images.githubusercontent.com/85328835/157773096-7d7713ff-6657-4113-83c0-100fd26db41e.png" width = "250"/> 
+<img src = "https://user-images.githubusercontent.com/85328835/157773075-6f9aec74-81ec-4838-87ef-62e4cc6f4d7a.png" width = "280"/>
+<img src = "https://user-images.githubusercontent.com/85328835/157773084-5e550907-8f26-47c3-82ef-fa2a92367bdf.png" width = "280"/>
+<img src = "https://user-images.githubusercontent.com/85328835/157773094-bfa9fe3e-11a9-426f-ad7f-c18fd5a92eb6.png" width = "280"/>
+<img src = "https://user-images.githubusercontent.com/85328835/157773096-7d7713ff-6657-4113-83c0-100fd26db41e.png" width = "280"/> 
 
 * There will be checkpoints in the game as I do believe it would be very hard to make any progress within the game without them. They also are save points so the player doesn't have to worry about exiting the game and losing all of their progress.
 
