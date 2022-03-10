@@ -1,8 +1,8 @@
-# The High Concept / Pitch Introduction 
+## The High Concept / Pitch Introduction 
 * _One little Gnome and one giant mountain. Notorious for being harsh, cold and cruel no one has ever made it to the top, but legends say the peak of the mountain lies a magical amulet, to anyone who wears it will provide them one wish that person longs for..._
 * _All alone, with the weight of his bag on top of his shoulders, the gnome has nothing to lose even if the mountain pushes him over and over again._ 
 
-# Mission Statement (About the Story and Game)  
+## Mission Statement (About the Story and Game)  
 ### Story:
 The game's story and goal is about our main protagonist the little gnome, his goal is to reach to the very top of the mountain to collect a magical amulet that will grant him a special and wonderful wish. To bring his loved ones back from the dead.
 While the gnome is still in denial, with each step towards the top he'll remember the moments he had with his friends and family, and for him to learn how to process his grief and remember the moments he had with them. 
@@ -17,14 +17,14 @@ The player will also have to sell items in order to not overload the backpack, i
 
 This will also fit into its theme of carrying a heavy burden and letting things go.
 
-# Inspiration
+## Inspiration
 <img src="https://img-eshop.cdn.nintendo.net/i/bc0bb51b14fcde8f0efadfc806c627c08f22dcb804c05d154b522841db586e5f.jpg" width = "500"/>
 <img src="https://user-images.githubusercontent.com/85328835/157681193-241fc86b-e7cc-4f52-a549-a0d56a6be26c.png" width = "280"/>
 <img src="https://user-images.githubusercontent.com/85328835/157681523-1ee051b4-2924-42a7-91c3-577103bdab96.png" width = "373"/>
 
 The idea for my game was inspired by other indie titles such as "A Short Hike", "Getting Over It" and "Celeste". I liked how their unique game styles are intertwined with their narratives. For example, their games show a deeper meaning  while the player/protagonist is climbing up the mountain, representing big changes or struggles player's/protagonist's life and how they feel about the entire process; And whether or not to give up halfway through their journey. 
 
-# Selling Points
+## Selling Points
 
 * Challenging but rewarding platformer 
 
