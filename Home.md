@@ -10,4 +10,4 @@ For my project, I will be going over my initial process while I was creating my 
 
 ## Link to Nuclino 
 
-https://app.nuclino.com/GameDevAssignments/Game-design/My-Game-Proposal-IDD-The-Gnome-and-the-Mountain-1a560782-c442-48a4-85a5-d92abc025db1
+https://app.nuclino.com/GameDevAssignments/Game-design
